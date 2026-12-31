@@ -11,8 +11,16 @@
 <meta property="og:url" content="https://ipadshortcuts.github.io/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23f4f5ee'/%3E%3Crect y='26' width='32' height='6' fill='%23aeb8ad'/%3E%3Cpath d='M9 9h14v11H9z' fill='none' stroke='%2310383c' stroke-width='3'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="guide.css">
+<script src="guide.js" defer></script>
 </head>
 <body>
+<!-- guide:bar -->
+<div class="gd-bar" role="navigation" aria-label="About this site">
+<p><strong>ipadshortcuts</strong> <span>Find and practice keyboard shortcuts for the iPad.</span></p>
+<div><button type="button" data-goto="gd-what">What it is</button><button type="button" data-goto="gd-how">How it works</button><button type="button" data-goto="gd-examples">Examples</button><button type="button" data-goto="gd-questions">Questions</button><a href="https://github.com/ipadshortcuts/ipadshortcuts.github.io">GitHub</a></div>
+</div>
+<!-- /guide:bar -->
 <header><h1>iPad keyboard shortcuts</h1>
 <div class="modes" role="group" aria-label="Mode"><button type="button" id="mfind" aria-pressed="true">Find</button><button type="button" id="mpractice" aria-pressed="false">Practice</button></div></header>
 <main>
@@ -25,6 +33,32 @@
 </section>
 <p class="note">Read from Apple's support pages in December 2026. Open the source link in each section to check for your iPadOS version. Some shortcuts never reach a web page, because iPadOS or the browser takes them first. In practice, those are reveal only.</p>
 </main>
+<!-- guide -->
+<div class="gd" role="region" aria-label="Guide">
+<div class="gd-sec" id="gd-what" tabindex="-1"><h2>What are iPad keyboard shortcuts?</h2><div>
+<p class="gd-lead">Connect a keyboard to an iPad and you can do most things without touching the glass: switch apps, take a screenshot, undo or jump to the home screen. Many of the shortcuts match the ones on a Mac, but they are easy to miss because nothing on the screen mentions them.</p>
+<p>This page collects 57 of them from Apple’s own support pages, with a link to the source in each section. Search by what you want to do or by the keys you pressed. Then switch to practice, where you see an action and press the keys until they stick.</p>
+<h3>Who it’s for</h3>
+<ul><li>New owners of an iPad keyboard</li><li>Mac users wondering what carries over</li><li>People who find touch tiring or difficult</li></ul></div></div>
+<div class="gd-sec" id="gd-how" tabindex="-1"><h2>How it works</h2>
+<ol><li><h3>Search</h3><p>Type an action such as “screenshot”, or keys such as “cmd z”.</p></li>
+<li><h3>Pick a section</h3><p>Editing, Getting around, Windows, Full Keyboard Access or the Pages app.</p></li>
+<li><h3>Practice</h3><p>Press the keys for the action shown. Missed ones come back at the end.</p></li>
+<li><h3>Reveal the rest</h3><p>Some combinations never reach a web page, so you mark those yourself.</p></li></ol></div>
+<div class="gd-sec" id="gd-examples" tabindex="-1"><h2>Examples</h2><div class="gd-exs">
+<div class="gd-ex"><h3>Search by action</h3><p class="gd-l">You enter</p><pre tabindex="0">screenshot</pre><p class="gd-l">You get</p><pre class="gd-out" tabindex="0">Shift + Command + 3: Take a screenshot
+Shift + Command + 4: Take a screenshot and open it in Markup</pre></div>
+<div class="gd-ex"><h3>Search by key</h3><p class="gd-l">You enter</p><pre tabindex="0">cmd z</pre><p class="gd-l">You get</p><pre class="gd-out" tabindex="0">Command + Z: Undo
+Shift + Command + Z: Redo</pre><p>Useful when you pressed something by accident and want to know what it did.</p></div></div></div>
+<div class="gd-sec" id="gd-questions" tabindex="-1"><h2>Questions</h2><div>
+<h3>Is there a way to see shortcuts on the iPad itself?</h3>
+<p>Yes. In many apps you can hold the Command key to see the shortcuts that app offers.</p>
+<h3>My keyboard has no Command key.</h3>
+<p>On many keyboards made for Windows, the Windows key does that job. For practice on this page, you can let Control stand in for Command.</p>
+<h3>Do these work on every iPad?</h3>
+<p>They were read from Apple’s pages in December 2026. Some depend on your iPadOS version, so open the source link if one doesn’t work.</p></div></div>
+</div>
+<!-- /guide -->
 <footer><p>Independent project, not affiliated with Apple. iPad is an Apple trademark.</p><p>Open source under MIT. <a href="https://github.com/ipadshortcuts/ipadshortcuts.github.io">Code and issues on GitHub</a></p></footer>
 <script type="module" src="app.js"></script>
 </body>
